@@ -41,3 +41,8 @@
 ### 📈 Son Güncellemeler (ATV)
 
 - 📺 **ATV / Altı Üstü İstanbul**: 20. Bölüm eklendi. (15.11.2026)
+
+### 📈 Son Güncellemeler (ATV)
+
+- 📺 **ATV / Altı Üstü İstanbul**: 21. Bölüm eklendi. (22.11.2026)
+- 📺 **ATV / Güneşin Doğduğu Yer**: 9. Bölüm eklendi. (22.11.2026)
